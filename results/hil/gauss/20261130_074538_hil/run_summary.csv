@@ -1,0 +1,4 @@
+Stage,Status,RuntimeSeconds,Details
+FPGA-in-the-loop MIMO BER and EVM simulation,PASS,98.9695861,Full communication-model HIL; FPGA GM4X computes H'*H and Hhat'*Hhat used for beamforming. BER/EVM and diagnostics reuse the same frames.
+Physical FPGA matrix and application validation,PASS,124.3588171,Runs paired perfect/estimated CSI accuracy and communication validation using the physical FPGA; two transactions per realization.
+Software and HIL timing benchmark,PASS,1.3838111,Separates host protocol calls and UART wire-time floor from end-to-end transaction latency.

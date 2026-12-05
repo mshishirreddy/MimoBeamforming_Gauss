@@ -1,0 +1,1196 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+----------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.1 (win64) Build 3526262 Mon Apr 18 15:48:16 MDT 2022
+| Date         : Wed Oct 28 22:25:34 2026
+| Host         : [redacted]
+| Command      : report_timing -max_paths 20 -file <repository-root>/conventional_hil/reports/conventional_critical_paths.rpt
+| Design       : gauss_accelerator_bd_wrapper
+| Device       : 7z020-clg484
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+----------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             0.386ns  (required time - arrival time)
+  Source:                 gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[0]
+                            (rising edge-triggered cell DSP48E1 clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        8.096ns  (logic 4.555ns (56.264%)  route 3.541ns (43.736%))
+  Logic Levels:           3  (DSP48E1=1 LUT6=2)
+  Clock Path Skew:        0.036ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.748ns = ( 12.748 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.942ns
+    Clock Pessimism Removal (CPR):    0.229ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.648     2.942    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/s00_axi_aclk
+    SLICE_X39Y87         FDRE                                         r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X39Y87         FDRE (Prop_fdre_C_Q)         0.456     3.398 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/Q
+                         net (fo=419, routed)         1.648     5.046    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/a_real_out_reg[15]_0
+    SLICE_X41Y71         LUT6 (Prop_lut6_I2_O)        0.124     5.170 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65/O
+                         net (fo=1, routed)           0.564     5.735    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65_n_0
+    SLICE_X37Y72         LUT6 (Prop_lut6_I5_O)        0.124     5.859 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_16__3/O
+                         net (fo=7, routed)           1.326     7.185    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/FSM_sequential_state_reg[2]_rep__1_0[0]
+    DSP48_X2Y36          DSP48E1 (Prop_dsp48e1_B[0]_PCOUT[0])
+                                                      3.851    11.036 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad/PCOUT[0]
+                         net (fo=1, routed)           0.002    11.038    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad_n_153
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[0]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.569    12.748    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/s00_axi_aclk
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/CLK
+                         clock pessimism              0.229    12.978    
+                         clock uncertainty           -0.154    12.823    
+    DSP48_X2Y37          DSP48E1 (Setup_dsp48e1_CLK_PCIN[0])
+                                                     -1.400    11.423    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw
+  -------------------------------------------------------------------
+                         required time                         11.423    
+                         arrival time                         -11.038    
+  -------------------------------------------------------------------
+                         slack                                  0.386    
+
+Slack (MET) :             0.386ns  (required time - arrival time)
+  Source:                 gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[10]
+                            (rising edge-triggered cell DSP48E1 clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        8.096ns  (logic 4.555ns (56.264%)  route 3.541ns (43.736%))
+  Logic Levels:           3  (DSP48E1=1 LUT6=2)
+  Clock Path Skew:        0.036ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.748ns = ( 12.748 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.942ns
+    Clock Pessimism Removal (CPR):    0.229ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.648     2.942    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/s00_axi_aclk
+    SLICE_X39Y87         FDRE                                         r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X39Y87         FDRE (Prop_fdre_C_Q)         0.456     3.398 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/Q
+                         net (fo=419, routed)         1.648     5.046    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/a_real_out_reg[15]_0
+    SLICE_X41Y71         LUT6 (Prop_lut6_I2_O)        0.124     5.170 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65/O
+                         net (fo=1, routed)           0.564     5.735    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65_n_0
+    SLICE_X37Y72         LUT6 (Prop_lut6_I5_O)        0.124     5.859 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_16__3/O
+                         net (fo=7, routed)           1.326     7.185    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/FSM_sequential_state_reg[2]_rep__1_0[0]
+    DSP48_X2Y36          DSP48E1 (Prop_dsp48e1_B[0]_PCOUT[10])
+                                                      3.851    11.036 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad/PCOUT[10]
+                         net (fo=1, routed)           0.002    11.038    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad_n_143
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[10]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.569    12.748    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/s00_axi_aclk
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/CLK
+                         clock pessimism              0.229    12.978    
+                         clock uncertainty           -0.154    12.823    
+    DSP48_X2Y37          DSP48E1 (Setup_dsp48e1_CLK_PCIN[10])
+                                                     -1.400    11.423    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw
+  -------------------------------------------------------------------
+                         required time                         11.423    
+                         arrival time                         -11.038    
+  -------------------------------------------------------------------
+                         slack                                  0.386    
+
+Slack (MET) :             0.386ns  (required time - arrival time)
+  Source:                 gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[11]
+                            (rising edge-triggered cell DSP48E1 clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        8.096ns  (logic 4.555ns (56.264%)  route 3.541ns (43.736%))
+  Logic Levels:           3  (DSP48E1=1 LUT6=2)
+  Clock Path Skew:        0.036ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.748ns = ( 12.748 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.942ns
+    Clock Pessimism Removal (CPR):    0.229ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.648     2.942    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/s00_axi_aclk
+    SLICE_X39Y87         FDRE                                         r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X39Y87         FDRE (Prop_fdre_C_Q)         0.456     3.398 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/Q
+                         net (fo=419, routed)         1.648     5.046    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/a_real_out_reg[15]_0
+    SLICE_X41Y71         LUT6 (Prop_lut6_I2_O)        0.124     5.170 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65/O
+                         net (fo=1, routed)           0.564     5.735    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65_n_0
+    SLICE_X37Y72         LUT6 (Prop_lut6_I5_O)        0.124     5.859 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_16__3/O
+                         net (fo=7, routed)           1.326     7.185    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/FSM_sequential_state_reg[2]_rep__1_0[0]
+    DSP48_X2Y36          DSP48E1 (Prop_dsp48e1_B[0]_PCOUT[11])
+                                                      3.851    11.036 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad/PCOUT[11]
+                         net (fo=1, routed)           0.002    11.038    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad_n_142
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[11]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.569    12.748    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/s00_axi_aclk
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/CLK
+                         clock pessimism              0.229    12.978    
+                         clock uncertainty           -0.154    12.823    
+    DSP48_X2Y37          DSP48E1 (Setup_dsp48e1_CLK_PCIN[11])
+                                                     -1.400    11.423    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw
+  -------------------------------------------------------------------
+                         required time                         11.423    
+                         arrival time                         -11.038    
+  -------------------------------------------------------------------
+                         slack                                  0.386    
+
+Slack (MET) :             0.386ns  (required time - arrival time)
+  Source:                 gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[12]
+                            (rising edge-triggered cell DSP48E1 clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        8.096ns  (logic 4.555ns (56.264%)  route 3.541ns (43.736%))
+  Logic Levels:           3  (DSP48E1=1 LUT6=2)
+  Clock Path Skew:        0.036ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.748ns = ( 12.748 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.942ns
+    Clock Pessimism Removal (CPR):    0.229ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.648     2.942    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/s00_axi_aclk
+    SLICE_X39Y87         FDRE                                         r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X39Y87         FDRE (Prop_fdre_C_Q)         0.456     3.398 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/Q
+                         net (fo=419, routed)         1.648     5.046    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/a_real_out_reg[15]_0
+    SLICE_X41Y71         LUT6 (Prop_lut6_I2_O)        0.124     5.170 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65/O
+                         net (fo=1, routed)           0.564     5.735    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65_n_0
+    SLICE_X37Y72         LUT6 (Prop_lut6_I5_O)        0.124     5.859 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_16__3/O
+                         net (fo=7, routed)           1.326     7.185    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/FSM_sequential_state_reg[2]_rep__1_0[0]
+    DSP48_X2Y36          DSP48E1 (Prop_dsp48e1_B[0]_PCOUT[12])
+                                                      3.851    11.036 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad/PCOUT[12]
+                         net (fo=1, routed)           0.002    11.038    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad_n_141
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[12]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.569    12.748    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/s00_axi_aclk
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/CLK
+                         clock pessimism              0.229    12.978    
+                         clock uncertainty           -0.154    12.823    
+    DSP48_X2Y37          DSP48E1 (Setup_dsp48e1_CLK_PCIN[12])
+                                                     -1.400    11.423    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw
+  -------------------------------------------------------------------
+                         required time                         11.423    
+                         arrival time                         -11.038    
+  -------------------------------------------------------------------
+                         slack                                  0.386    
+
+Slack (MET) :             0.386ns  (required time - arrival time)
+  Source:                 gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[13]
+                            (rising edge-triggered cell DSP48E1 clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        8.096ns  (logic 4.555ns (56.264%)  route 3.541ns (43.736%))
+  Logic Levels:           3  (DSP48E1=1 LUT6=2)
+  Clock Path Skew:        0.036ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.748ns = ( 12.748 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.942ns
+    Clock Pessimism Removal (CPR):    0.229ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.648     2.942    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/s00_axi_aclk
+    SLICE_X39Y87         FDRE                                         r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X39Y87         FDRE (Prop_fdre_C_Q)         0.456     3.398 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/Q
+                         net (fo=419, routed)         1.648     5.046    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/a_real_out_reg[15]_0
+    SLICE_X41Y71         LUT6 (Prop_lut6_I2_O)        0.124     5.170 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65/O
+                         net (fo=1, routed)           0.564     5.735    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65_n_0
+    SLICE_X37Y72         LUT6 (Prop_lut6_I5_O)        0.124     5.859 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_16__3/O
+                         net (fo=7, routed)           1.326     7.185    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/FSM_sequential_state_reg[2]_rep__1_0[0]
+    DSP48_X2Y36          DSP48E1 (Prop_dsp48e1_B[0]_PCOUT[13])
+                                                      3.851    11.036 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad/PCOUT[13]
+                         net (fo=1, routed)           0.002    11.038    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad_n_140
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[13]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.569    12.748    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/s00_axi_aclk
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/CLK
+                         clock pessimism              0.229    12.978    
+                         clock uncertainty           -0.154    12.823    
+    DSP48_X2Y37          DSP48E1 (Setup_dsp48e1_CLK_PCIN[13])
+                                                     -1.400    11.423    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw
+  -------------------------------------------------------------------
+                         required time                         11.423    
+                         arrival time                         -11.038    
+  -------------------------------------------------------------------
+                         slack                                  0.386    
+
+Slack (MET) :             0.386ns  (required time - arrival time)
+  Source:                 gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[14]
+                            (rising edge-triggered cell DSP48E1 clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        8.096ns  (logic 4.555ns (56.264%)  route 3.541ns (43.736%))
+  Logic Levels:           3  (DSP48E1=1 LUT6=2)
+  Clock Path Skew:        0.036ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.748ns = ( 12.748 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.942ns
+    Clock Pessimism Removal (CPR):    0.229ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.648     2.942    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/s00_axi_aclk
+    SLICE_X39Y87         FDRE                                         r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X39Y87         FDRE (Prop_fdre_C_Q)         0.456     3.398 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/Q
+                         net (fo=419, routed)         1.648     5.046    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/a_real_out_reg[15]_0
+    SLICE_X41Y71         LUT6 (Prop_lut6_I2_O)        0.124     5.170 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65/O
+                         net (fo=1, routed)           0.564     5.735    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65_n_0
+    SLICE_X37Y72         LUT6 (Prop_lut6_I5_O)        0.124     5.859 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_16__3/O
+                         net (fo=7, routed)           1.326     7.185    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/FSM_sequential_state_reg[2]_rep__1_0[0]
+    DSP48_X2Y36          DSP48E1 (Prop_dsp48e1_B[0]_PCOUT[14])
+                                                      3.851    11.036 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad/PCOUT[14]
+                         net (fo=1, routed)           0.002    11.038    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad_n_139
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[14]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.569    12.748    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/s00_axi_aclk
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/CLK
+                         clock pessimism              0.229    12.978    
+                         clock uncertainty           -0.154    12.823    
+    DSP48_X2Y37          DSP48E1 (Setup_dsp48e1_CLK_PCIN[14])
+                                                     -1.400    11.423    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw
+  -------------------------------------------------------------------
+                         required time                         11.423    
+                         arrival time                         -11.038    
+  -------------------------------------------------------------------
+                         slack                                  0.386    
+
+Slack (MET) :             0.386ns  (required time - arrival time)
+  Source:                 gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[15]
+                            (rising edge-triggered cell DSP48E1 clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        8.096ns  (logic 4.555ns (56.264%)  route 3.541ns (43.736%))
+  Logic Levels:           3  (DSP48E1=1 LUT6=2)
+  Clock Path Skew:        0.036ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.748ns = ( 12.748 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.942ns
+    Clock Pessimism Removal (CPR):    0.229ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.648     2.942    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/s00_axi_aclk
+    SLICE_X39Y87         FDRE                                         r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X39Y87         FDRE (Prop_fdre_C_Q)         0.456     3.398 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/Q
+                         net (fo=419, routed)         1.648     5.046    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/a_real_out_reg[15]_0
+    SLICE_X41Y71         LUT6 (Prop_lut6_I2_O)        0.124     5.170 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65/O
+                         net (fo=1, routed)           0.564     5.735    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65_n_0
+    SLICE_X37Y72         LUT6 (Prop_lut6_I5_O)        0.124     5.859 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_16__3/O
+                         net (fo=7, routed)           1.326     7.185    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/FSM_sequential_state_reg[2]_rep__1_0[0]
+    DSP48_X2Y36          DSP48E1 (Prop_dsp48e1_B[0]_PCOUT[15])
+                                                      3.851    11.036 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad/PCOUT[15]
+                         net (fo=1, routed)           0.002    11.038    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad_n_138
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[15]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.569    12.748    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/s00_axi_aclk
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/CLK
+                         clock pessimism              0.229    12.978    
+                         clock uncertainty           -0.154    12.823    
+    DSP48_X2Y37          DSP48E1 (Setup_dsp48e1_CLK_PCIN[15])
+                                                     -1.400    11.423    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw
+  -------------------------------------------------------------------
+                         required time                         11.423    
+                         arrival time                         -11.038    
+  -------------------------------------------------------------------
+                         slack                                  0.386    
+
+Slack (MET) :             0.386ns  (required time - arrival time)
+  Source:                 gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[16]
+                            (rising edge-triggered cell DSP48E1 clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        8.096ns  (logic 4.555ns (56.264%)  route 3.541ns (43.736%))
+  Logic Levels:           3  (DSP48E1=1 LUT6=2)
+  Clock Path Skew:        0.036ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.748ns = ( 12.748 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.942ns
+    Clock Pessimism Removal (CPR):    0.229ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.648     2.942    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/s00_axi_aclk
+    SLICE_X39Y87         FDRE                                         r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X39Y87         FDRE (Prop_fdre_C_Q)         0.456     3.398 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/Q
+                         net (fo=419, routed)         1.648     5.046    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/a_real_out_reg[15]_0
+    SLICE_X41Y71         LUT6 (Prop_lut6_I2_O)        0.124     5.170 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65/O
+                         net (fo=1, routed)           0.564     5.735    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65_n_0
+    SLICE_X37Y72         LUT6 (Prop_lut6_I5_O)        0.124     5.859 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_16__3/O
+                         net (fo=7, routed)           1.326     7.185    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/FSM_sequential_state_reg[2]_rep__1_0[0]
+    DSP48_X2Y36          DSP48E1 (Prop_dsp48e1_B[0]_PCOUT[16])
+                                                      3.851    11.036 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad/PCOUT[16]
+                         net (fo=1, routed)           0.002    11.038    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad_n_137
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[16]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.569    12.748    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/s00_axi_aclk
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/CLK
+                         clock pessimism              0.229    12.978    
+                         clock uncertainty           -0.154    12.823    
+    DSP48_X2Y37          DSP48E1 (Setup_dsp48e1_CLK_PCIN[16])
+                                                     -1.400    11.423    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw
+  -------------------------------------------------------------------
+                         required time                         11.423    
+                         arrival time                         -11.038    
+  -------------------------------------------------------------------
+                         slack                                  0.386    
+
+Slack (MET) :             0.386ns  (required time - arrival time)
+  Source:                 gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[17]
+                            (rising edge-triggered cell DSP48E1 clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        8.096ns  (logic 4.555ns (56.264%)  route 3.541ns (43.736%))
+  Logic Levels:           3  (DSP48E1=1 LUT6=2)
+  Clock Path Skew:        0.036ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.748ns = ( 12.748 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.942ns
+    Clock Pessimism Removal (CPR):    0.229ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.648     2.942    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/s00_axi_aclk
+    SLICE_X39Y87         FDRE                                         r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X39Y87         FDRE (Prop_fdre_C_Q)         0.456     3.398 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/Q
+                         net (fo=419, routed)         1.648     5.046    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/a_real_out_reg[15]_0
+    SLICE_X41Y71         LUT6 (Prop_lut6_I2_O)        0.124     5.170 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65/O
+                         net (fo=1, routed)           0.564     5.735    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65_n_0
+    SLICE_X37Y72         LUT6 (Prop_lut6_I5_O)        0.124     5.859 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_16__3/O
+                         net (fo=7, routed)           1.326     7.185    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/FSM_sequential_state_reg[2]_rep__1_0[0]
+    DSP48_X2Y36          DSP48E1 (Prop_dsp48e1_B[0]_PCOUT[17])
+                                                      3.851    11.036 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad/PCOUT[17]
+                         net (fo=1, routed)           0.002    11.038    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad_n_136
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[17]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.569    12.748    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/s00_axi_aclk
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/CLK
+                         clock pessimism              0.229    12.978    
+                         clock uncertainty           -0.154    12.823    
+    DSP48_X2Y37          DSP48E1 (Setup_dsp48e1_CLK_PCIN[17])
+                                                     -1.400    11.423    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw
+  -------------------------------------------------------------------
+                         required time                         11.423    
+                         arrival time                         -11.038    
+  -------------------------------------------------------------------
+                         slack                                  0.386    
+
+Slack (MET) :             0.386ns  (required time - arrival time)
+  Source:                 gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[18]
+                            (rising edge-triggered cell DSP48E1 clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        8.096ns  (logic 4.555ns (56.264%)  route 3.541ns (43.736%))
+  Logic Levels:           3  (DSP48E1=1 LUT6=2)
+  Clock Path Skew:        0.036ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.748ns = ( 12.748 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.942ns
+    Clock Pessimism Removal (CPR):    0.229ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.648     2.942    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/s00_axi_aclk
+    SLICE_X39Y87         FDRE                                         r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X39Y87         FDRE (Prop_fdre_C_Q)         0.456     3.398 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/Q
+                         net (fo=419, routed)         1.648     5.046    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/a_real_out_reg[15]_0
+    SLICE_X41Y71         LUT6 (Prop_lut6_I2_O)        0.124     5.170 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65/O
+                         net (fo=1, routed)           0.564     5.735    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65_n_0
+    SLICE_X37Y72         LUT6 (Prop_lut6_I5_O)        0.124     5.859 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_16__3/O
+                         net (fo=7, routed)           1.326     7.185    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/FSM_sequential_state_reg[2]_rep__1_0[0]
+    DSP48_X2Y36          DSP48E1 (Prop_dsp48e1_B[0]_PCOUT[18])
+                                                      3.851    11.036 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad/PCOUT[18]
+                         net (fo=1, routed)           0.002    11.038    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad_n_135
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[18]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.569    12.748    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/s00_axi_aclk
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/CLK
+                         clock pessimism              0.229    12.978    
+                         clock uncertainty           -0.154    12.823    
+    DSP48_X2Y37          DSP48E1 (Setup_dsp48e1_CLK_PCIN[18])
+                                                     -1.400    11.423    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw
+  -------------------------------------------------------------------
+                         required time                         11.423    
+                         arrival time                         -11.038    
+  -------------------------------------------------------------------
+                         slack                                  0.386    
+
+Slack (MET) :             0.386ns  (required time - arrival time)
+  Source:                 gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[19]
+                            (rising edge-triggered cell DSP48E1 clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        8.096ns  (logic 4.555ns (56.264%)  route 3.541ns (43.736%))
+  Logic Levels:           3  (DSP48E1=1 LUT6=2)
+  Clock Path Skew:        0.036ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.748ns = ( 12.748 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.942ns
+    Clock Pessimism Removal (CPR):    0.229ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.648     2.942    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/s00_axi_aclk
+    SLICE_X39Y87         FDRE                                         r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X39Y87         FDRE (Prop_fdre_C_Q)         0.456     3.398 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/Q
+                         net (fo=419, routed)         1.648     5.046    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/a_real_out_reg[15]_0
+    SLICE_X41Y71         LUT6 (Prop_lut6_I2_O)        0.124     5.170 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65/O
+                         net (fo=1, routed)           0.564     5.735    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65_n_0
+    SLICE_X37Y72         LUT6 (Prop_lut6_I5_O)        0.124     5.859 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_16__3/O
+                         net (fo=7, routed)           1.326     7.185    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/FSM_sequential_state_reg[2]_rep__1_0[0]
+    DSP48_X2Y36          DSP48E1 (Prop_dsp48e1_B[0]_PCOUT[19])
+                                                      3.851    11.036 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad/PCOUT[19]
+                         net (fo=1, routed)           0.002    11.038    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad_n_134
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[19]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.569    12.748    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/s00_axi_aclk
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/CLK
+                         clock pessimism              0.229    12.978    
+                         clock uncertainty           -0.154    12.823    
+    DSP48_X2Y37          DSP48E1 (Setup_dsp48e1_CLK_PCIN[19])
+                                                     -1.400    11.423    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw
+  -------------------------------------------------------------------
+                         required time                         11.423    
+                         arrival time                         -11.038    
+  -------------------------------------------------------------------
+                         slack                                  0.386    
+
+Slack (MET) :             0.386ns  (required time - arrival time)
+  Source:                 gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[1]
+                            (rising edge-triggered cell DSP48E1 clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        8.096ns  (logic 4.555ns (56.264%)  route 3.541ns (43.736%))
+  Logic Levels:           3  (DSP48E1=1 LUT6=2)
+  Clock Path Skew:        0.036ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.748ns = ( 12.748 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.942ns
+    Clock Pessimism Removal (CPR):    0.229ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.648     2.942    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/s00_axi_aclk
+    SLICE_X39Y87         FDRE                                         r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X39Y87         FDRE (Prop_fdre_C_Q)         0.456     3.398 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/Q
+                         net (fo=419, routed)         1.648     5.046    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/a_real_out_reg[15]_0
+    SLICE_X41Y71         LUT6 (Prop_lut6_I2_O)        0.124     5.170 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65/O
+                         net (fo=1, routed)           0.564     5.735    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65_n_0
+    SLICE_X37Y72         LUT6 (Prop_lut6_I5_O)        0.124     5.859 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_16__3/O
+                         net (fo=7, routed)           1.326     7.185    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/FSM_sequential_state_reg[2]_rep__1_0[0]
+    DSP48_X2Y36          DSP48E1 (Prop_dsp48e1_B[0]_PCOUT[1])
+                                                      3.851    11.036 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad/PCOUT[1]
+                         net (fo=1, routed)           0.002    11.038    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad_n_152
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[1]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.569    12.748    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/s00_axi_aclk
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/CLK
+                         clock pessimism              0.229    12.978    
+                         clock uncertainty           -0.154    12.823    
+    DSP48_X2Y37          DSP48E1 (Setup_dsp48e1_CLK_PCIN[1])
+                                                     -1.400    11.423    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw
+  -------------------------------------------------------------------
+                         required time                         11.423    
+                         arrival time                         -11.038    
+  -------------------------------------------------------------------
+                         slack                                  0.386    
+
+Slack (MET) :             0.386ns  (required time - arrival time)
+  Source:                 gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[20]
+                            (rising edge-triggered cell DSP48E1 clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        8.096ns  (logic 4.555ns (56.264%)  route 3.541ns (43.736%))
+  Logic Levels:           3  (DSP48E1=1 LUT6=2)
+  Clock Path Skew:        0.036ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.748ns = ( 12.748 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.942ns
+    Clock Pessimism Removal (CPR):    0.229ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.648     2.942    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/s00_axi_aclk
+    SLICE_X39Y87         FDRE                                         r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X39Y87         FDRE (Prop_fdre_C_Q)         0.456     3.398 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/Q
+                         net (fo=419, routed)         1.648     5.046    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/a_real_out_reg[15]_0
+    SLICE_X41Y71         LUT6 (Prop_lut6_I2_O)        0.124     5.170 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65/O
+                         net (fo=1, routed)           0.564     5.735    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65_n_0
+    SLICE_X37Y72         LUT6 (Prop_lut6_I5_O)        0.124     5.859 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_16__3/O
+                         net (fo=7, routed)           1.326     7.185    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/FSM_sequential_state_reg[2]_rep__1_0[0]
+    DSP48_X2Y36          DSP48E1 (Prop_dsp48e1_B[0]_PCOUT[20])
+                                                      3.851    11.036 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad/PCOUT[20]
+                         net (fo=1, routed)           0.002    11.038    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad_n_133
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[20]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.569    12.748    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/s00_axi_aclk
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/CLK
+                         clock pessimism              0.229    12.978    
+                         clock uncertainty           -0.154    12.823    
+    DSP48_X2Y37          DSP48E1 (Setup_dsp48e1_CLK_PCIN[20])
+                                                     -1.400    11.423    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw
+  -------------------------------------------------------------------
+                         required time                         11.423    
+                         arrival time                         -11.038    
+  -------------------------------------------------------------------
+                         slack                                  0.386    
+
+Slack (MET) :             0.386ns  (required time - arrival time)
+  Source:                 gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[21]
+                            (rising edge-triggered cell DSP48E1 clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        8.096ns  (logic 4.555ns (56.264%)  route 3.541ns (43.736%))
+  Logic Levels:           3  (DSP48E1=1 LUT6=2)
+  Clock Path Skew:        0.036ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.748ns = ( 12.748 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.942ns
+    Clock Pessimism Removal (CPR):    0.229ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.648     2.942    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/s00_axi_aclk
+    SLICE_X39Y87         FDRE                                         r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X39Y87         FDRE (Prop_fdre_C_Q)         0.456     3.398 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/Q
+                         net (fo=419, routed)         1.648     5.046    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/a_real_out_reg[15]_0
+    SLICE_X41Y71         LUT6 (Prop_lut6_I2_O)        0.124     5.170 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65/O
+                         net (fo=1, routed)           0.564     5.735    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65_n_0
+    SLICE_X37Y72         LUT6 (Prop_lut6_I5_O)        0.124     5.859 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_16__3/O
+                         net (fo=7, routed)           1.326     7.185    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/FSM_sequential_state_reg[2]_rep__1_0[0]
+    DSP48_X2Y36          DSP48E1 (Prop_dsp48e1_B[0]_PCOUT[21])
+                                                      3.851    11.036 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad/PCOUT[21]
+                         net (fo=1, routed)           0.002    11.038    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad_n_132
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[21]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.569    12.748    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/s00_axi_aclk
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/CLK
+                         clock pessimism              0.229    12.978    
+                         clock uncertainty           -0.154    12.823    
+    DSP48_X2Y37          DSP48E1 (Setup_dsp48e1_CLK_PCIN[21])
+                                                     -1.400    11.423    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw
+  -------------------------------------------------------------------
+                         required time                         11.423    
+                         arrival time                         -11.038    
+  -------------------------------------------------------------------
+                         slack                                  0.386    
+
+Slack (MET) :             0.386ns  (required time - arrival time)
+  Source:                 gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[22]
+                            (rising edge-triggered cell DSP48E1 clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        8.096ns  (logic 4.555ns (56.264%)  route 3.541ns (43.736%))
+  Logic Levels:           3  (DSP48E1=1 LUT6=2)
+  Clock Path Skew:        0.036ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.748ns = ( 12.748 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.942ns
+    Clock Pessimism Removal (CPR):    0.229ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.648     2.942    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/s00_axi_aclk
+    SLICE_X39Y87         FDRE                                         r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X39Y87         FDRE (Prop_fdre_C_Q)         0.456     3.398 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/Q
+                         net (fo=419, routed)         1.648     5.046    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/a_real_out_reg[15]_0
+    SLICE_X41Y71         LUT6 (Prop_lut6_I2_O)        0.124     5.170 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65/O
+                         net (fo=1, routed)           0.564     5.735    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65_n_0
+    SLICE_X37Y72         LUT6 (Prop_lut6_I5_O)        0.124     5.859 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_16__3/O
+                         net (fo=7, routed)           1.326     7.185    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/FSM_sequential_state_reg[2]_rep__1_0[0]
+    DSP48_X2Y36          DSP48E1 (Prop_dsp48e1_B[0]_PCOUT[22])
+                                                      3.851    11.036 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad/PCOUT[22]
+                         net (fo=1, routed)           0.002    11.038    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad_n_131
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[22]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.569    12.748    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/s00_axi_aclk
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/CLK
+                         clock pessimism              0.229    12.978    
+                         clock uncertainty           -0.154    12.823    
+    DSP48_X2Y37          DSP48E1 (Setup_dsp48e1_CLK_PCIN[22])
+                                                     -1.400    11.423    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw
+  -------------------------------------------------------------------
+                         required time                         11.423    
+                         arrival time                         -11.038    
+  -------------------------------------------------------------------
+                         slack                                  0.386    
+
+Slack (MET) :             0.386ns  (required time - arrival time)
+  Source:                 gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[23]
+                            (rising edge-triggered cell DSP48E1 clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        8.096ns  (logic 4.555ns (56.264%)  route 3.541ns (43.736%))
+  Logic Levels:           3  (DSP48E1=1 LUT6=2)
+  Clock Path Skew:        0.036ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.748ns = ( 12.748 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.942ns
+    Clock Pessimism Removal (CPR):    0.229ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.648     2.942    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/s00_axi_aclk
+    SLICE_X39Y87         FDRE                                         r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X39Y87         FDRE (Prop_fdre_C_Q)         0.456     3.398 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/Q
+                         net (fo=419, routed)         1.648     5.046    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/a_real_out_reg[15]_0
+    SLICE_X41Y71         LUT6 (Prop_lut6_I2_O)        0.124     5.170 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65/O
+                         net (fo=1, routed)           0.564     5.735    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65_n_0
+    SLICE_X37Y72         LUT6 (Prop_lut6_I5_O)        0.124     5.859 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_16__3/O
+                         net (fo=7, routed)           1.326     7.185    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/FSM_sequential_state_reg[2]_rep__1_0[0]
+    DSP48_X2Y36          DSP48E1 (Prop_dsp48e1_B[0]_PCOUT[23])
+                                                      3.851    11.036 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad/PCOUT[23]
+                         net (fo=1, routed)           0.002    11.038    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad_n_130
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[23]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.569    12.748    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/s00_axi_aclk
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/CLK
+                         clock pessimism              0.229    12.978    
+                         clock uncertainty           -0.154    12.823    
+    DSP48_X2Y37          DSP48E1 (Setup_dsp48e1_CLK_PCIN[23])
+                                                     -1.400    11.423    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw
+  -------------------------------------------------------------------
+                         required time                         11.423    
+                         arrival time                         -11.038    
+  -------------------------------------------------------------------
+                         slack                                  0.386    
+
+Slack (MET) :             0.386ns  (required time - arrival time)
+  Source:                 gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[24]
+                            (rising edge-triggered cell DSP48E1 clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        8.096ns  (logic 4.555ns (56.264%)  route 3.541ns (43.736%))
+  Logic Levels:           3  (DSP48E1=1 LUT6=2)
+  Clock Path Skew:        0.036ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.748ns = ( 12.748 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.942ns
+    Clock Pessimism Removal (CPR):    0.229ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.648     2.942    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/s00_axi_aclk
+    SLICE_X39Y87         FDRE                                         r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X39Y87         FDRE (Prop_fdre_C_Q)         0.456     3.398 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/Q
+                         net (fo=419, routed)         1.648     5.046    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/a_real_out_reg[15]_0
+    SLICE_X41Y71         LUT6 (Prop_lut6_I2_O)        0.124     5.170 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65/O
+                         net (fo=1, routed)           0.564     5.735    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65_n_0
+    SLICE_X37Y72         LUT6 (Prop_lut6_I5_O)        0.124     5.859 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_16__3/O
+                         net (fo=7, routed)           1.326     7.185    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/FSM_sequential_state_reg[2]_rep__1_0[0]
+    DSP48_X2Y36          DSP48E1 (Prop_dsp48e1_B[0]_PCOUT[24])
+                                                      3.851    11.036 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad/PCOUT[24]
+                         net (fo=1, routed)           0.002    11.038    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad_n_129
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[24]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.569    12.748    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/s00_axi_aclk
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/CLK
+                         clock pessimism              0.229    12.978    
+                         clock uncertainty           -0.154    12.823    
+    DSP48_X2Y37          DSP48E1 (Setup_dsp48e1_CLK_PCIN[24])
+                                                     -1.400    11.423    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw
+  -------------------------------------------------------------------
+                         required time                         11.423    
+                         arrival time                         -11.038    
+  -------------------------------------------------------------------
+                         slack                                  0.386    
+
+Slack (MET) :             0.386ns  (required time - arrival time)
+  Source:                 gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[25]
+                            (rising edge-triggered cell DSP48E1 clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        8.096ns  (logic 4.555ns (56.264%)  route 3.541ns (43.736%))
+  Logic Levels:           3  (DSP48E1=1 LUT6=2)
+  Clock Path Skew:        0.036ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.748ns = ( 12.748 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.942ns
+    Clock Pessimism Removal (CPR):    0.229ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.648     2.942    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/s00_axi_aclk
+    SLICE_X39Y87         FDRE                                         r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X39Y87         FDRE (Prop_fdre_C_Q)         0.456     3.398 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/Q
+                         net (fo=419, routed)         1.648     5.046    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/a_real_out_reg[15]_0
+    SLICE_X41Y71         LUT6 (Prop_lut6_I2_O)        0.124     5.170 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65/O
+                         net (fo=1, routed)           0.564     5.735    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65_n_0
+    SLICE_X37Y72         LUT6 (Prop_lut6_I5_O)        0.124     5.859 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_16__3/O
+                         net (fo=7, routed)           1.326     7.185    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/FSM_sequential_state_reg[2]_rep__1_0[0]
+    DSP48_X2Y36          DSP48E1 (Prop_dsp48e1_B[0]_PCOUT[25])
+                                                      3.851    11.036 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad/PCOUT[25]
+                         net (fo=1, routed)           0.002    11.038    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad_n_128
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[25]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.569    12.748    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/s00_axi_aclk
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/CLK
+                         clock pessimism              0.229    12.978    
+                         clock uncertainty           -0.154    12.823    
+    DSP48_X2Y37          DSP48E1 (Setup_dsp48e1_CLK_PCIN[25])
+                                                     -1.400    11.423    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw
+  -------------------------------------------------------------------
+                         required time                         11.423    
+                         arrival time                         -11.038    
+  -------------------------------------------------------------------
+                         slack                                  0.386    
+
+Slack (MET) :             0.386ns  (required time - arrival time)
+  Source:                 gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[26]
+                            (rising edge-triggered cell DSP48E1 clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        8.096ns  (logic 4.555ns (56.264%)  route 3.541ns (43.736%))
+  Logic Levels:           3  (DSP48E1=1 LUT6=2)
+  Clock Path Skew:        0.036ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.748ns = ( 12.748 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.942ns
+    Clock Pessimism Removal (CPR):    0.229ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.648     2.942    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/s00_axi_aclk
+    SLICE_X39Y87         FDRE                                         r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X39Y87         FDRE (Prop_fdre_C_Q)         0.456     3.398 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/Q
+                         net (fo=419, routed)         1.648     5.046    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/a_real_out_reg[15]_0
+    SLICE_X41Y71         LUT6 (Prop_lut6_I2_O)        0.124     5.170 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65/O
+                         net (fo=1, routed)           0.564     5.735    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65_n_0
+    SLICE_X37Y72         LUT6 (Prop_lut6_I5_O)        0.124     5.859 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_16__3/O
+                         net (fo=7, routed)           1.326     7.185    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/FSM_sequential_state_reg[2]_rep__1_0[0]
+    DSP48_X2Y36          DSP48E1 (Prop_dsp48e1_B[0]_PCOUT[26])
+                                                      3.851    11.036 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad/PCOUT[26]
+                         net (fo=1, routed)           0.002    11.038    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad_n_127
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[26]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.569    12.748    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/s00_axi_aclk
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/CLK
+                         clock pessimism              0.229    12.978    
+                         clock uncertainty           -0.154    12.823    
+    DSP48_X2Y37          DSP48E1 (Setup_dsp48e1_CLK_PCIN[26])
+                                                     -1.400    11.423    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw
+  -------------------------------------------------------------------
+                         required time                         11.423    
+                         arrival time                         -11.038    
+  -------------------------------------------------------------------
+                         slack                                  0.386    
+
+Slack (MET) :             0.386ns  (required time - arrival time)
+  Source:                 gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[27]
+                            (rising edge-triggered cell DSP48E1 clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        8.096ns  (logic 4.555ns (56.264%)  route 3.541ns (43.736%))
+  Logic Levels:           3  (DSP48E1=1 LUT6=2)
+  Clock Path Skew:        0.036ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.748ns = ( 12.748 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.942ns
+    Clock Pessimism Removal (CPR):    0.229ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.648     2.942    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/s00_axi_aclk
+    SLICE_X39Y87         FDRE                                         r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X39Y87         FDRE (Prop_fdre_C_Q)         0.456     3.398 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/Q
+                         net (fo=419, routed)         1.648     5.046    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/a_real_out_reg[15]_0
+    SLICE_X41Y71         LUT6 (Prop_lut6_I2_O)        0.124     5.170 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65/O
+                         net (fo=1, routed)           0.564     5.735    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65_n_0
+    SLICE_X37Y72         LUT6 (Prop_lut6_I5_O)        0.124     5.859 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_16__3/O
+                         net (fo=7, routed)           1.326     7.185    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/FSM_sequential_state_reg[2]_rep__1_0[0]
+    DSP48_X2Y36          DSP48E1 (Prop_dsp48e1_B[0]_PCOUT[27])
+                                                      3.851    11.036 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad/PCOUT[27]
+                         net (fo=1, routed)           0.002    11.038    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad_n_126
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[27]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.569    12.748    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/s00_axi_aclk
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/CLK
+                         clock pessimism              0.229    12.978    
+                         clock uncertainty           -0.154    12.823    
+    DSP48_X2Y37          DSP48E1 (Setup_dsp48e1_CLK_PCIN[27])
+                                                     -1.400    11.423    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw
+  -------------------------------------------------------------------
+                         required time                         11.423    
+                         arrival time                         -11.038    
+  -------------------------------------------------------------------
+                         slack                                  0.386    
+
+
+
+

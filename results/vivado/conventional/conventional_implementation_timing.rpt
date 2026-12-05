@@ -1,0 +1,328 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.1 (win64) Build 3526262 Mon Apr 18 15:48:16 MDT 2022
+| Date         : Wed Oct 28 22:25:34 2026
+| Host         : [redacted]
+| Command      : report_timing_summary -file <repository-root>/conventional_hil/reports/conventional_implementation_timing.rpt
+| Design       : gauss_accelerator_bd_wrapper
+| Device       : 7z020-clg484
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+-----------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+No report available as report_methodology has not been run prior. Run report_methodology on the current design for the summary of methodology violations.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (0)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (0)
+5. checking no_input_delay (0)
+6. checking no_output_delay (0)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (0)
+------------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (0)
+------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (0)
+------------------------------
+ There are 0 input ports with no input delay specified.
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (0)
+-------------------------------
+ There are 0 ports with no output delay specified.
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+      0.386        0.000                      0                18009        0.032        0.000                      0                18009        4.020        0.000                       0                  4886  
+
+
+All user specified timing constraints are met.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+Clock       Waveform(ns)       Period(ns)      Frequency(MHz)
+-----       ------------       ----------      --------------
+clk_fpga_0  {0.000 5.000}      10.000          100.000         
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+clk_fpga_0          0.386        0.000                      0                18009        0.032        0.000                      0                18009        4.020        0.000                       0                  4886  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  clk_fpga_0
+  To Clock:  clk_fpga_0
+
+Setup :            0  Failing Endpoints,  Worst Slack        0.386ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.032ns,  Total Violation        0.000ns
+PW    :            0  Failing Endpoints,  Worst Slack        4.020ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.386ns  (required time - arrival time)
+  Source:                 gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[0]
+                            (rising edge-triggered cell DSP48E1 clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        8.096ns  (logic 4.555ns (56.264%)  route 3.541ns (43.736%))
+  Logic Levels:           3  (DSP48E1=1 LUT6=2)
+  Clock Path Skew:        0.036ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.748ns = ( 12.748 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.942ns
+    Clock Pessimism Removal (CPR):    0.229ns
+  Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.300ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.193     1.193    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.101     1.294 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.648     2.942    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/s00_axi_aclk
+    SLICE_X39Y87         FDRE                                         r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X39Y87         FDRE (Prop_fdre_C_Q)         0.456     3.398 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/Q
+                         net (fo=419, routed)         1.648     5.046    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/a_real_out_reg[15]_0
+    SLICE_X41Y71         LUT6 (Prop_lut6_I2_O)        0.124     5.170 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65/O
+                         net (fo=1, routed)           0.564     5.735    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_65_n_0
+    SLICE_X37Y72         LUT6 (Prop_lut6_I5_O)        0.124     5.859 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/real_raw_i_16__3/O
+                         net (fo=7, routed)           1.326     7.185    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/FSM_sequential_state_reg[2]_rep__1_0[0]
+    DSP48_X2Y36          DSP48E1 (Prop_dsp48e1_B[0]_PCOUT[0])
+                                                      3.851    11.036 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad/PCOUT[0]
+                         net (fo=1, routed)           0.002    11.038    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/ad_n_153
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/PCIN[0]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                     10.000    10.000 r  
+    PS7_X0Y0             PS7                          0.000    10.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           1.088    11.088    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.091    11.179 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        1.569    12.748    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/s00_axi_aclk
+    DSP48_X2Y37          DSP48E1                                      r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw/CLK
+                         clock pessimism              0.229    12.978    
+                         clock uncertainty           -0.154    12.823    
+    DSP48_X2Y37          DSP48E1 (Setup_dsp48e1_CLK_PCIN[0])
+                                                     -1.400    11.423    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/imag_raw
+  -------------------------------------------------------------------
+                         required time                         11.423    
+                         arrival time                         -11.038    
+  -------------------------------------------------------------------
+                         slack                                  0.386    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.032ns  (arrival time - required time)
+  Source:                 gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE33/acc_imag_out_reg[21]/C
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/result_imag_reg[15][21]/D
+                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk_fpga_0
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk_fpga_0 rise@0.000ns - clk_fpga_0 rise@0.000ns)
+  Data Path Delay:        0.363ns  (logic 0.141ns (38.813%)  route 0.222ns (61.187%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.259ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.177ns
+    Source Clock Delay      (SCD):    0.883ns
+    Clock Pessimism Removal (CPR):    0.035ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           0.310     0.310    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.336 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        0.547     0.883    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE33/s00_axi_aclk
+    SLICE_X48Y80         FDRE                                         r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE33/acc_imag_out_reg[21]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X48Y80         FDRE (Prop_fdre_C_Q)         0.141     1.024 r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE33/acc_imag_out_reg[21]/Q
+                         net (fo=2, routed)           0.222     1.246    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/c_imag_bus[621]
+    SLICE_X51Y81         FDRE                                         r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/result_imag_reg[15][21]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk_fpga_0 rise edge)
+                                                      0.000     0.000 r  
+    PS7_X0Y0             PS7                          0.000     0.000 r  gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
+                         net (fo=1, routed)           0.337     0.337    gauss_accelerator_bd_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
+    BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     0.366 r  gauss_accelerator_bd_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
+                         net (fo=4890, routed)        0.811     1.177    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/s00_axi_aclk
+    SLICE_X51Y81         FDRE                                         r  gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/result_imag_reg[15][21]/C
+                         clock pessimism             -0.035     1.142    
+    SLICE_X51Y81         FDRE (Hold_fdre_C_D)         0.072     1.214    gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/result_imag_reg[15][21]
+  -------------------------------------------------------------------
+                         required time                         -1.214    
+                         arrival time                           1.246    
+  -------------------------------------------------------------------
+                         slack                                  0.032    
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         clk_fpga_0
+Waveform(ns):       { 0.000 5.000 }
+Period(ns):         10.000
+Sources:            { gauss_accelerator_bd_i/processing_system7_0/inst/PS7_i/FCLKCLK[0] }
+
+Check Type        Corner  Lib Pin      Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location      Pin
+Min Period        n/a     DSP48E1/CLK  n/a            3.884         10.000      6.116      DSP48_X3Y35   gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE01/imag_raw/CLK
+Low Pulse Width   Slow    SRLC32E/CLK  n/a            0.980         5.000       4.020      SLICE_X32Y88  gauss_accelerator_bd_i/axi_interconnect_0/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/RD.r_channel_0/rd_data_fifo_0/memory_reg[31][0]_srl32/CLK
+High Pulse Width  Slow    SRLC32E/CLK  n/a            0.980         5.000       4.020      SLICE_X32Y88  gauss_accelerator_bd_i/axi_interconnect_0/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/RD.r_channel_0/rd_data_fifo_0/memory_reg[31][0]_srl32/CLK
+
+
+

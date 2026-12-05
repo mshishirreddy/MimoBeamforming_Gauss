@@ -1,0 +1,82 @@
+# Vivado generated files
+**/.Xil/
+**/*.cache/
+**/*.gen/
+**/*.runs/
+**/*.sim/
+**/*.hw/
+**/*.tmp/
+**/*.ip_user_files/
+**/vivado_*.jou
+**/vivado*.log
+**/xsim.dir/
+**/webtalk*.jou
+**/webtalk*.log
+
+# Vitis and Eclipse generated workspaces
+**/.metadata/
+**/Debug/
+**/Release/
+**/_ide/
+**/RemoteSystemsTempFiles/
+**/build/
+**/platform/.Xil/
+
+# Generated executables and simulation outputs
+*.bit
+*.ltx
+*.elf
+*.o
+*.obj
+*.d
+*.map
+*.wdb
+*.str
+*.pb
+
+# MATLAB generated state and caches
+*.asv
+*.m~
+*.slxc
+**/slprj/
+**/codegen/
+**/matlab_crash_dump.*
+
+# Large regenerable MATLAB result packages
+/matlab/results/
+**/results/**/*.mat
+**/results/**/*.fig
+**/results/**/*.png
+**/results/**/*.jpg
+
+# Temporary logs and editor/OS files
+*.log
+*.jou
+*.tmp
+*.bak
+*.backup
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local user settings and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+/matlab/backup_before_*/
+/matlab/conventional_hil/backup_before_*/
+/matlab/results/
+/docs/matlab/backup_before_*/
+/docs/matlab/results/
+/docs/conventional_hil/backup_before_*/
+/results/vivado/gauss/nextstep.runs/
+!docs/matlab/results/
+!docs/matlab/results/mimo_evm.png
+!docs/matlab/results/beamforming_gain.png
+!docs/matlab/results/fixed_point_sqnr.png
+!docs/matlab/results/fixed_point_mimo_ber.png

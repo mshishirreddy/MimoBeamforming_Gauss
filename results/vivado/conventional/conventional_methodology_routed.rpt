@@ -1,0 +1,285 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.1 (win64) Build 3526262 Mon Apr 18 15:48:16 MDT 2022
+| Date         : Wed Oct 28 21:37:00 2026
+| Host         : [redacted]
+| Command      : report_methodology -file gauss_accelerator_bd_wrapper_methodology_drc_routed.rpt -pb gauss_accelerator_bd_wrapper_methodology_drc_routed.pb -rpx gauss_accelerator_bd_wrapper_methodology_drc_routed.rpx
+| Design       : gauss_accelerator_bd_wrapper
+| Device       : xc7z020clg484-1
+| Speed File   : -1
+| Design State : Fully Routed
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Methodology
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+             Max violations: <unlimited>
+             Violations found: 50
++-----------+----------+-----------------------+------------+
+| Rule      | Severity | Description           | Violations |
++-----------+----------+-----------------------+------------+
+| TIMING-16 | Warning  | Large setup violation | 50         |
++-----------+----------+-----------------------+------------+
+
+2. REPORT DETAILS
+-----------------
+TIMING-16#1 Warning
+Large setup violation  
+There is a large setup violation of -1.045 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_real_out_reg[15]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#2 Warning
+Large setup violation  
+There is a large setup violation of -1.053 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_real_out_reg[13]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#3 Warning
+Large setup violation  
+There is a large setup violation of -1.066 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_real_out_reg[16]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#4 Warning
+Large setup violation  
+There is a large setup violation of -1.086 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_real_out_reg[18]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#5 Warning
+Large setup violation  
+There is a large setup violation of -1.088 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_imag_out_reg[16]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#6 Warning
+Large setup violation  
+There is a large setup violation of -1.104 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_imag_out_reg[18]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#7 Warning
+Large setup violation  
+There is a large setup violation of -1.162 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_real_out_reg[19]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#8 Warning
+Large setup violation  
+There is a large setup violation of -1.170 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_real_out_reg[17]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#9 Warning
+Large setup violation  
+There is a large setup violation of -1.178 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_imag_out_reg[19]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#10 Warning
+Large setup violation  
+There is a large setup violation of -1.183 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_real_out_reg[20]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#11 Warning
+Large setup violation  
+There is a large setup violation of -1.199 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_imag_out_reg[17]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#12 Warning
+Large setup violation  
+There is a large setup violation of -1.202 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_imag_out_reg[20]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#13 Warning
+Large setup violation  
+There is a large setup violation of -1.203 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_real_out_reg[22]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#14 Warning
+Large setup violation  
+There is a large setup violation of -1.218 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_imag_out_reg[22]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#15 Warning
+Large setup violation  
+There is a large setup violation of -1.279 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_real_out_reg[23]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#16 Warning
+Large setup violation  
+There is a large setup violation of -1.287 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_real_out_reg[21]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#17 Warning
+Large setup violation  
+There is a large setup violation of -1.292 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_imag_out_reg[23]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#18 Warning
+Large setup violation  
+There is a large setup violation of -1.301 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_real_out_reg[24]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#19 Warning
+Large setup violation  
+There is a large setup violation of -1.313 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_imag_out_reg[21]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#20 Warning
+Large setup violation  
+There is a large setup violation of -1.316 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_imag_out_reg[24]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#21 Warning
+Large setup violation  
+There is a large setup violation of -1.321 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_real_out_reg[26]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#22 Warning
+Large setup violation  
+There is a large setup violation of -1.332 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_imag_out_reg[26]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#23 Warning
+Large setup violation  
+There is a large setup violation of -1.397 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_real_out_reg[27]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#24 Warning
+Large setup violation  
+There is a large setup violation of -1.405 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_real_out_reg[25]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#25 Warning
+Large setup violation  
+There is a large setup violation of -1.406 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_imag_out_reg[27]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#26 Warning
+Large setup violation  
+There is a large setup violation of -1.418 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_real_out_reg[28]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#27 Warning
+Large setup violation  
+There is a large setup violation of -1.427 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_imag_out_reg[25]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#28 Warning
+Large setup violation  
+There is a large setup violation of -1.431 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_imag_out_reg[28]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#29 Warning
+Large setup violation  
+There is a large setup violation of -1.438 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_real_out_reg[30]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#30 Warning
+Large setup violation  
+There is a large setup violation of -1.447 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_imag_out_reg[30]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#31 Warning
+Large setup violation  
+There is a large setup violation of -1.514 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_real_out_reg[31]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#32 Warning
+Large setup violation  
+There is a large setup violation of -1.521 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_imag_out_reg[31]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#33 Warning
+Large setup violation  
+There is a large setup violation of -1.522 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_real_out_reg[29]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#34 Warning
+Large setup violation  
+There is a large setup violation of -1.536 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_real_out_reg[32]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#35 Warning
+Large setup violation  
+There is a large setup violation of -1.542 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_imag_out_reg[29]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#36 Warning
+Large setup violation  
+There is a large setup violation of -1.545 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_imag_out_reg[32]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#37 Warning
+Large setup violation  
+There is a large setup violation of -1.556 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_real_out_reg[34]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#38 Warning
+Large setup violation  
+There is a large setup violation of -1.561 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_imag_out_reg[34]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#39 Warning
+Large setup violation  
+There is a large setup violation of -1.632 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_real_out_reg[35]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#40 Warning
+Large setup violation  
+There is a large setup violation of -1.635 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_imag_out_reg[35]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#41 Warning
+Large setup violation  
+There is a large setup violation of -1.640 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_real_out_reg[33]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#42 Warning
+Large setup violation  
+There is a large setup violation of -1.653 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_real_out_reg[36]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#43 Warning
+Large setup violation  
+There is a large setup violation of -1.656 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_imag_out_reg[33]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#44 Warning
+Large setup violation  
+There is a large setup violation of -1.659 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_imag_out_reg[36]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#45 Warning
+Large setup violation  
+There is a large setup violation of -1.673 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_real_out_reg[38]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#46 Warning
+Large setup violation  
+There is a large setup violation of -1.675 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_imag_out_reg[38]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#47 Warning
+Large setup violation  
+There is a large setup violation of -1.749 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_imag_out_reg[39]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#48 Warning
+Large setup violation  
+There is a large setup violation of -1.749 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_real_out_reg[39]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#49 Warning
+Large setup violation  
+There is a large setup violation of -1.757 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_real_out_reg[37]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+TIMING-16#50 Warning
+Large setup violation  
+There is a large setup violation of -1.770 ns between gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/feed_k_reg[1]/C (clocked by clk_fpga_0) and gauss_accelerator_bd_i/gauss_accelerator_ax_0/inst/gauss_accelerator_axi_lite_v1_0_S00_AXI_inst/accelerator_array/array/PE00/acc_imag_out_reg[37]/D (clocked by clk_fpga_0). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+Related violations: <none>
+
+
