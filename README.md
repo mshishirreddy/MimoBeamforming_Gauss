@@ -11,7 +11,7 @@ The fixed-point RTL uses signed 16-bit Q4.12 real and imaginary components and 4
 
 ## Gauss complex multiplication
 
-For (a + j b)(c + j d), the Gauss form uses three real multiplications:
+For (a + j b)(c + j d), the Gauss form uses 3 real multiplications:
 
     p1 = a*c
     p2 = b*d
